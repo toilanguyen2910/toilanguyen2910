@@ -1,7 +1,12 @@
 <p align="center">
   <img src="./assets/flicker-name.svg" alt="MY NAME IS NGUYEN" />
 </p>
-[![toilanguyen2910 on GitRanks: stars rank #7,100 in Vietnam](https://gitranks.com/badge/user/toilanguyen2910/rank.svg?scope=country)](https://gitranks.com/profile/toilanguyen2910/country)
+<a href="https://gitranks.com/profile/toilanguyen2910/country">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/toilanguyen2910/rank.svg?scope=country&amp;theme=dark">
+    <img src="https://gitranks.com/badge/user/toilanguyen2910/rank.svg?scope=country&amp;theme=light" alt="toilanguyen2910 on GitRanks: stars rank #7,100 in Vietnam">
+  </picture>
+</a>
 <p align="center">
   <img src="./assets/cockpit-hud.svg" alt="Vũ Hoàng Khôi Nguyên — Aero-Cockpit Telemetry HUD" />
 </p>
