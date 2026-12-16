@@ -1,119 +1,36 @@
 <p align="center">
-  <img src="./assets/flicker-name.svg" alt="MY NAME IS NGUYEN" />
-</p>
-<a href="https://gitranks.com/profile/toilanguyen2910/country">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/toilanguyen2910/rank.svg?scope=country&amp;theme=dark">
-    <img src="https://gitranks.com/badge/user/toilanguyen2910/rank.svg?scope=country&amp;theme=light" alt="toilanguyen2910 on GitRanks: stars rank #7,100 in Vietnam">
-  </picture>
-</a>
-<p align="center">
-  <img src="./assets/cockpit-hud.svg" alt="Vũ Hoàng Khôi Nguyên — Aero-Cockpit Telemetry HUD" />
+  <img src="./assets/hero-3d.svg" alt="Vũ Hoàng Khôi Nguyên — Monochrome 3D Wireframe" width="100%" />
 </p>
 
-<p align="center">
-  <a href="#vaa-share"><img src="https://img.shields.io/badge/NOW_BUILDING-VAA_SHARE-080B11?style=for-the-badge&labelColor=0F172A&color=38BDF8" alt="Now building VAA Share" /></a>
-</p>
+### `01` Selected Work
 
-<p align="center">
-  <img src="./assets/hud-divider.svg" alt="" />
-</p>
+| Project | Description |
+| :--- | :--- |
+| [**agy-usage-pulse**](https://github.com/toilanguyen2910/agy-usage-pulse) | Antigravity plugin &amp; MCP App for live model quotas, token analytics &amp; GitHub-style AI heatmap. |
+| [**promptfilm**](https://github.com/toilanguyen2910/promptfilm) | One-sentence to researched 3D Three.js motion graphic &amp; frame-exact MP4s. |
+| [**betaker**](https://github.com/toilanguyen2910/betaker) | AI-powered security code auditor &amp; automated patching CLI in Python. |
+| [**auto-sniper-app**](https://github.com/toilanguyen2910/auto-sniper-app) | Multi-task web auto-sniper with FastAPI, WebSocket HUD &amp; Playwright. |
+| [**lucian-ai-chat-exporter**](https://github.com/toilanguyen2910/lucian-ai-chat-exporter) | One-click AI chat handoff &amp; full-fidelity export (PDF, MD, Word) — Chrome MV3. |
+| [**game-dev-studio**](https://github.com/toilanguyen2910/game-dev-studio) | AI coding agent toolkit for game dev (skills, roles, templates &amp; Godot). |
+| **VAA Share** *(Private)* | Academic resource sharing platform built for Vietnam Aviation Academy. |
 
-<a id="vaa-share"></a>
+<br />
 
-### `01 //` ✈️ Flagship System — VAA Share
+### `02` Stack
 
-> 🔒 **Private Project** · Academic resource sharing platform built for Vietnam Aviation Academy.
+```text
+Languages   TypeScript · JavaScript · Python · SQL · Bash
+Systems     React 19 · Vite · Node 22 · FastAPI · MySQL 8 · Playwright · Three.js
+AI / Flow   Antigravity · Claude Code · Codex CLI · Gemini CLI · Cursor
+```
 
-<p align="center">
-  <img src="./assets/hud-divider.svg" alt="" />
-</p>
+<br />
 
-### `02 //` 🛰️ Selected Systems &amp; Open-Source Lab
+### `03` Links
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/promptfilm"><b>🎬 promptfilm</b></a><br />
-      <sub>One sentence in, a researched 3D motion graphic out — Claude Code skill generating looping real-time Three.js HTML films &amp; frame-exact MP4s.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/betaker"><b>🛡️ betaker</b></a><br />
-      <sub>AI-powered security code auditor &amp; automated patching CLI tool engineered in Python.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/auto-sniper-app"><b>⚡ auto-sniper-app</b></a><br />
-      <sub>High-speed multi-task web auto-sniper with FastAPI backend, real-time WebSocket HUD, encrypted storage, and Playwright engine.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/lucian-ai-chat-exporter"><b>🧩 lucian-ai-chat-exporter</b></a><br />
-      <sub>One-click AI chat handoff &amp; full-fidelity export (PDF, Markdown, Word, HWPX) for ChatGPT, Claude, Gemini &amp; Grok (Chrome MV3).</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/game-dev-studio"><b>🎮 game-dev-studio</b></a><br />
-      <sub>Game development toolkit for AI coding agents: 10 skills, 10 agent roles, 7 templates, and a runnable Godot example.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/toilanguyen2910/toeic-lr-practice"><b>🎧 toeic-lr-practice</b></a><br />
-      <sub>React 19 + TypeScript TOEIC L&amp;R trainer with 10–990 scoring, 195 unit tests &amp; 78 Chrome CDP integration tests.</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="./assets/hud-divider.svg" alt="" />
-</p>
-
-### `03 //` 🧰 Tech Arsenal &amp; AI Agents
-
-<p>
-  <b>LANGUAGES</b><br />
-  <img src="https://img.shields.io/badge/JavaScript-080B11?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-080B11?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-080B11?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-080B11?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-080B11?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
-</p>
-
-<p>
-  <b>FRAMEWORKS &amp; INFRASTRUCTURE</b><br />
-  <img src="https://img.shields.io/badge/React_19-080B11?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-080B11?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js_22-080B11?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js 22" />
-  <img src="https://img.shields.io/badge/Express-080B11?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-080B11?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/MySQL_8-080B11?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL 8" />
-  <img src="https://img.shields.io/badge/Playwright-080B11?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Three.js-080B11?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Vercel-080B11?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-</p>
-
-<p>
-  <b>AI AGENTS &amp; VERIFICATION</b><br />
-  <img src="https://img.shields.io/badge/Claude_Code-080B11?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex_CLI-080B11?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Codex CLI" />
-  <img src="https://img.shields.io/badge/Gemini_CLI-080B11?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini CLI" />
-  <img src="https://img.shields.io/badge/Cursor-080B11?style=for-the-badge&logo=cursor&logoColor=FFFFFF" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Signed_Commits-080B11?style=for-the-badge&logo=git&logoColor=F05032" alt="Signed Commits" />
-</p>
-
-<p align="center">
-  <img src="./assets/hud-divider.svg" alt="" />
-</p>
-
-### `04 //` 📡 Comms &amp; Uplinks
-
-<p align="center">
-  <a href="https://www.facebook.com/sourrrkngyn7/"><img src="https://img.shields.io/badge/Facebook-080B11?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" /></a>
-  <a href="https://www.instagram.com/sourrrr_kngyn/"><img src="https://img.shields.io/badge/Instagram-080B11?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="mailto:taipan27.game@gmail.com"><img src="https://img.shields.io/badge/Email-080B11?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://github.com/toilanguyen2910?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-080B11?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="Repositories" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/hud-footer.svg" alt="End of Transmission" />
+<p align="left">
+  <a href="https://github.com/toilanguyen2910?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0A0A0A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="mailto:taipan27.game@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
+  <a href="https://www.facebook.com/sourrrkngyn7/"><img src="https://img.shields.io/badge/Facebook-0A0A0A?style=flat-square&logo=facebook&logoColor=FFFFFF" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/sourrrr_kngyn/"><img src="https://img.shields.io/badge/Instagram-0A0A0A?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
 </p>
