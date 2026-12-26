@@ -7,12 +7,6 @@
 | Project | Description |
 | :--- | :--- |
 | [**agy-usage-pulse**](https://github.com/toilanguyen2910/agy-usage-pulse) | Antigravity plugin &amp; MCP App for live model quotas, token analytics &amp; GitHub-style AI heatmap. |
-| [**promptfilm**](https://github.com/toilanguyen2910/promptfilm) | One-sentence to researched 3D Three.js motion graphic &amp; frame-exact MP4s. |
-| [**betaker**](https://github.com/toilanguyen2910/betaker) | AI-powered security code auditor &amp; automated patching CLI in Python. |
-| [**auto-sniper-app**](https://github.com/toilanguyen2910/auto-sniper-app) | Multi-task web auto-sniper with FastAPI, WebSocket HUD &amp; Playwright. |
-| [**lucian-ai-chat-exporter**](https://github.com/toilanguyen2910/lucian-ai-chat-exporter) | One-click AI chat handoff &amp; full-fidelity export (PDF, MD, Word) — Chrome MV3. |
-| [**game-dev-studio**](https://github.com/toilanguyen2910/game-dev-studio) | AI coding agent toolkit for game dev (skills, roles, templates &amp; Godot). |
-| **VAA Share** *(Private)* | Academic resource sharing platform built for Vietnam Aviation Academy. |
 
 <br />
 
