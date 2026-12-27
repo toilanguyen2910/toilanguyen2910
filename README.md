@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/hero-3d.svg" alt="Vũ Hoàng Khôi Nguyên — Monochrome 3D Wireframe" width="100%" />
-</p>
+
 
 
 
@@ -14,15 +12,6 @@
 
 <br />
 
-###  Stack
-
-```text
-Languages   TypeScript · JavaScript · Python · SQL · Bash
-Systems     React 19 · Vite · Node 22 · FastAPI · MySQL 8 · Playwright · Three.js
-AI / Flow   Antigravity · Claude Code · Codex CLI · Gemini CLI · Cursor
-```
-
-<br />
 
 ###  Links
 
