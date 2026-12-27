@@ -2,15 +2,11 @@
   <img src="./assets/hero-3d.svg" alt="Vũ Hoàng Khôi Nguyên — Monochrome 3D Wireframe" width="100%" />
 </p>
 
-### `01` Selected Work
 
-| Project | Description |
-| :--- | :--- |
-| [**agy-usage-pulse**](https://github.com/toilanguyen2910/agy-usage-pulse) | Antigravity plugin &amp; MCP App for live model quotas, token analytics &amp; GitHub-style AI heatmap. |
 
 <br />
 
-### `02` Activity (3D)
+###  Activity (3D)
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-monochrome-3d.svg" alt="3D Contribution Graph" width="100%" />
@@ -18,7 +14,7 @@
 
 <br />
 
-### `03` Stack
+###  Stack
 
 ```text
 Languages   TypeScript · JavaScript · Python · SQL · Bash
@@ -28,7 +24,7 @@ AI / Flow   Antigravity · Claude Code · Codex CLI · Gemini CLI · Cursor
 
 <br />
 
-### `04` Links
+###  Links
 
 <p align="left">
   <a href="https://github.com/toilanguyen2910?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0A0A0A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
