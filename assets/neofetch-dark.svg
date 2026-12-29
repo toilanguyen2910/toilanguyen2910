@@ -1,50 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace">
   <defs>
-    <!-- Animated spectrum gradient for ASCII art & accents -->
-    <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee">
-        <animate attributeName="stop-color" values="#22d3ee;#818cf8;#f472b6;#34d399;#22d3ee" dur="9s" repeatCount="indefinite"/>
+    <!-- Subtle monochrome shimmer for ASCII art -->
+    <linearGradient id="monoShimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b949e">
+        <animate attributeName="stop-color" values="#6e7681;#c9d1d9;#8b949e;#6e7681" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#a855f7">
-        <animate attributeName="stop-color" values="#a855f7;#f472b6;#34d399;#22d3ee;#a855f7" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#d0d7de">
+        <animate attributeName="stop-color" values="#e6edf3;#8b949e;#c9d1d9;#e6edf3" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#f472b6">
-        <animate attributeName="stop-color" values="#f472b6;#34d399;#22d3ee;#a855f7;#f472b6" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#6e7681">
+        <animate attributeName="stop-color" values="#8b949e;#f0f6fc;#6e7681;#8b949e" dur="8s" repeatCount="indefinite"/>
       </stop>
-    </linearGradient>
-
-    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4">
-        <animate attributeName="stop-color" values="#06b6d4;#7c3aed;#ec4899;#06b6d4" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#8b5cf6">
-        <animate attributeName="stop-color" values="#8b5cf6;#ec4899;#06b6d4;#8b5cf6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#ec4899">
-        <animate attributeName="stop-color" values="#ec4899;#06b6d4;#8b5cf6;#ec4899" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.55"/>
     </linearGradient>
 
     <style>
-      .bg { fill: #0d1117; stroke: url(#borderGlow); stroke-width: 1.5; }
-      .ascii { font-size: 13.5px; fill: url(#spectrum); white-space: pre; font-weight: 500; letter-spacing: 0.4px; }
-      .title { font-size: 15px; fill: url(#spectrum); font-weight: 700; }
-      .section { font-size: 14px; fill: #38bdf8; font-weight: 700; }
-      .key { font-size: 14px; fill: #f59e0b; font-weight: 600; }
-      .dots { font-size: 14px; fill: #484f58; }
-      .val { font-size: 14px; fill: #e6edf3; }
-      .accent { font-size: 14px; fill: #34d399; font-weight: 600; }
-      .pink { font-size: 14px; fill: #f472b6; font-weight: 600; }
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.25; }
+      .ascii { font-size: 13.5px; fill: url(#monoShimmer); white-space: pre; font-weight: 500; letter-spacing: 0.4px; }
+      .title { font-size: 15px; fill: #f0f6fc; font-weight: 700; }
+      .section { font-size: 14px; fill: #8b949e; font-weight: 700; }
+      .key { font-size: 14px; fill: #d0d7de; font-weight: 600; }
+      .dots { font-size: 14px; fill: #30363d; }
+      .val { font-size: 14px; fill: #f0f6fc; }
+      .sub { font-size: 14px; fill: #c9d1d9; }
       .muted { font-size: 12.5px; fill: #6e7681; }
-      .win-dot { opacity: 0.9; }
       .cursor {
-        fill: #38bdf8;
+        fill: #c9d1d9;
         animation: blink 1.1s step-end infinite;
       }
       @keyframes blink {
@@ -55,21 +35,21 @@
   </defs>
 
   <!-- Outer Card -->
-  <rect class="bg" x="1" y="1" width="978" height="468" rx="12" ry="12"/>
+  <rect class="bg" x="1" y="1" width="978" height="468" rx="10" ry="10"/>
 
   <!-- Top Terminal Chrome -->
-  <rect x="1.5" y="1.5" width="977" height="34" rx="11" ry="11" fill="#161b22"/>
+  <rect x="1.5" y="1.5" width="977" height="34" rx="9" ry="9" fill="#161b22"/>
   <rect x="1.5" y="20" width="977" height="16" fill="#161b22"/>
-  <line x1="1.5" y1="36" x2="978.5" y2="36" stroke="#30363d" stroke-width="1"/>
-  <circle class="win-dot" cx="22" cy="19" r="5.5" fill="#ff5f56"/>
-  <circle class="win-dot" cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
-  <circle class="win-dot" cx="58" cy="19" r="5.5" fill="#27c93f"/>
-  <text x="490" y="23.5" text-anchor="middle" class="muted">toilanguyen2910@github: ~ (neofetch)</text>
+  <line x1="1.5" y1="36" x2="978.5" y2="36" stroke="#21262d" stroke-width="1"/>
+  <circle cx="22" cy="19" r="5" fill="#484f58"/>
+  <circle cx="39" cy="19" r="5" fill="#6e7681"/>
+  <circle cx="56" cy="19" r="5" fill="#8b949e"/>
+  <text x="490" y="23.5" text-anchor="middle" class="muted">toilanguyen2910@github: ~</text>
 
   <!-- Subtle vertical divider -->
-  <line x1="362" y1="58" x2="362" y2="432" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="362" y1="58" x2="362" y2="432" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
 
-  <!-- Left: Animated Gradient ASCII Art (AI / Cyber Emblem + KN) -->
+  <!-- Left: Monochrome ASCII Art -->
   <g transform="translate(36, 78)">
     <text class="ascii" xml:space="preserve" y="14">          .::====++====::.</text>
     <text class="ascii" xml:space="preserve" y="31">      .:=+*#%%@@@@@@@@%%#*+=:.</text>
@@ -99,34 +79,34 @@
     <!-- Title -->
     <text class="title" x="0" y="12">toilanguyen2910@github</text>
     <rect class="cursor" x="190" y="-1" width="8" height="15" rx="1"/>
-    <line x1="208" y1="7" x2="554" y2="7" stroke="#30363d" stroke-width="1"/>
+    <line x1="208" y1="7" x2="554" y2="7" stroke="#21262d" stroke-width="1"/>
 
     <!-- Core Info -->
     <text x="0" y="42"><tspan class="key">Name:</tspan><tspan class="dots"> .................... </tspan><tspan class="val">Vũ Hoàng Khôi Nguyên</tspan></text>
-    <text x="0" y="66"><tspan class="key">OS:</tspan><tspan class="dots"> ...................... </tspan><tspan class="val">Windows 11</tspan></text>
-    <text x="0" y="90"><tspan class="key">Uptime:</tspan><tspan class="dots"> .................. </tspan><tspan class="val" id="uptime">1 year, 6 months, 14 days</tspan></text>
-    <text x="0" y="114"><tspan class="key">Location:</tspan><tspan class="dots"> ................ </tspan><tspan class="val">Ho Chi Minh City, VN</tspan></text>
-    <text x="0" y="138"><tspan class="key">Kernel:</tspan><tspan class="dots"> .................. </tspan><tspan class="pink">KING OF AI · Toolmaker</tspan></text>
-    <text x="0" y="162"><tspan class="key">Flagship:</tspan><tspan class="dots"> ................ </tspan><tspan class="accent">GVAKey v1.3.2 (C# · MIT)</tspan></text>
+    <text x="0" y="66"><tspan class="key">OS:</tspan><tspan class="dots"> ...................... </tspan><tspan class="sub">Windows 11</tspan></text>
+    <text x="0" y="90"><tspan class="key">Uptime:</tspan><tspan class="dots"> .................. </tspan><tspan class="sub" id="uptime">1 year, 6 months, 14 days</tspan></text>
+    <text x="0" y="114"><tspan class="key">Location:</tspan><tspan class="dots"> ................ </tspan><tspan class="sub">Ho Chi Minh City, VN</tspan></text>
+    <text x="0" y="138"><tspan class="key">Kernel:</tspan><tspan class="dots"> .................. </tspan><tspan class="val">KING OF AI · Toolmaker</tspan></text>
+    <text x="0" y="162"><tspan class="key">Flagship:</tspan><tspan class="dots"> ................ </tspan><tspan class="val">GVAKey v1.3.2 (C# · MIT)</tspan></text>
 
     <!-- Languages -->
-    <text x="0" y="198"><tspan class="key">Languages.Code:</tspan><tspan class="dots"> .......... </tspan><tspan class="val">Python, TS, C#, JS, Shell</tspan></text>
-    <text x="0" y="222"><tspan class="key">Languages.Real:</tspan><tspan class="dots"> .......... </tspan><tspan class="val">Vietnamese, English, German</tspan></text>
+    <text x="0" y="198"><tspan class="key">Languages.Code:</tspan><tspan class="dots"> .......... </tspan><tspan class="sub">Python, TS, C#, JS, Shell</tspan></text>
+    <text x="0" y="222"><tspan class="key">Languages.Real:</tspan><tspan class="dots"> .......... </tspan><tspan class="sub">Vietnamese, English, German</tspan></text>
 
     <!-- Contact -->
     <text class="section" x="0" y="258">— Contact</text>
-    <line x1="88" y1="253" x2="554" y2="253" stroke="#30363d" stroke-width="1"/>
-    <text x="0" y="284"><tspan class="key">Email:</tspan><tspan class="dots"> ................... </tspan><tspan class="val">taipan27.game@gmail.com</tspan></text>
-    <text x="0" y="308"><tspan class="key">Facebook:</tspan><tspan class="dots"> ................ </tspan><tspan class="val">fb.com/sourrrkngyn7</tspan></text>
-    <text x="0" y="332"><tspan class="key">Instagram:</tspan><tspan class="dots"> ............... </tspan><tspan class="val">@sourrrr_kngyn</tspan></text>
+    <line x1="88" y1="253" x2="554" y2="253" stroke="#21262d" stroke-width="1"/>
+    <text x="0" y="284"><tspan class="key">Email:</tspan><tspan class="dots"> ................... </tspan><tspan class="sub">taipan27.game@gmail.com</tspan></text>
+    <text x="0" y="308"><tspan class="key">Facebook:</tspan><tspan class="dots"> ................ </tspan><tspan class="sub">fb.com/sourrrkngyn7</tspan></text>
+    <text x="0" y="332"><tspan class="key">Instagram:</tspan><tspan class="dots"> ............... </tspan><tspan class="sub">@sourrrr_kngyn</tspan></text>
 
     <!-- GitHub Stats -->
     <text class="section" x="0" y="366">— GitHub Stats</text>
-    <line x1="128" y1="361" x2="554" y2="361" stroke="#30363d" stroke-width="1"/>
-    <text x="0" y="392"><tspan class="key">Repos:</tspan><tspan class="dots"> ..... </tspan><tspan class="val" id="repos">38</tspan><tspan class="muted"> (</tspan><tspan class="accent" id="own_repos">31</tspan><tspan class="muted"> own)</tspan><tspan class="dots">  |  </tspan><tspan class="key">Stars:</tspan><tspan class="dots"> ....... </tspan><tspan class="val" id="stars">8</tspan></text>
+    <line x1="128" y1="361" x2="554" y2="361" stroke="#21262d" stroke-width="1"/>
+    <text x="0" y="392"><tspan class="key">Repos:</tspan><tspan class="dots"> ..... </tspan><tspan class="val" id="repos">38</tspan><tspan class="muted"> (</tspan><tspan class="sub" id="own_repos">31</tspan><tspan class="muted"> own)</tspan><tspan class="dots">  |  </tspan><tspan class="key">Stars:</tspan><tspan class="dots"> ....... </tspan><tspan class="val" id="stars">8</tspan></text>
     <text x="0" y="416"><tspan class="key">Followers:</tspan><tspan class="dots"> . </tspan><tspan class="val" id="followers">61</tspan><tspan class="dots">           |  </tspan><tspan class="key">Contribs:</tspan><tspan class="dots"> .... </tspan><tspan class="val" id="contribs">702</tspan></text>
   </g>
 
-  <!-- Palette Bar (neofetch style, animated gradient strip) -->
-  <rect x="2" y="463" width="976" height="5" rx="2.5" fill="url(#headerBar)"/>
+  <!-- Bottom hairline -->
+  <rect x="2" y="465" width="976" height="3" rx="1.5" fill="#21262d"/>
 </svg>

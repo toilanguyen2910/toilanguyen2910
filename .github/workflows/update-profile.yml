@@ -1,4 +1,4 @@
-name: Update Profile (Neofetch + 3D Contrib)
+name: Update Profile (Neofetch Monochrome)
 
 on:
   schedule:
@@ -25,16 +25,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_neofetch.py
 
-      - name: Generate 3D Contribution Graph (Rainbow)
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
       - name: Commit & Push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/neofetch-dark.svg profile-3d-contrib/
-          git diff --cached --quiet || git commit -m "chore: update neofetch card & 3d contrib"
+          git add assets/neofetch-dark.svg
+          git diff --cached --quiet || git commit -m "chore: update neofetch card stats"
           git push
