@@ -11,7 +11,8 @@ from pathlib import Path
 
 USERNAME = "toilanguyen2910"
 FLAGSHIP_REPO = "GVAKey"
-SVG_PATH = Path(__file__).resolve().parent.parent / "assets" / "neofetch-dark.svg"
+SVG_PATH = Path(__file__).resolve().parent.parent / "assets" / "neofetch-mono.svg"
+GVAKEY_CARD_PATH = Path(__file__).resolve().parent.parent / "assets" / "gvakey-card.svg"
 
 
 def gh_get(url: str) -> dict | list:

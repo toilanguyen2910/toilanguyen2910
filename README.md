@@ -8,8 +8,8 @@
 
 <br /><br />
 
-<!-- Neofetch Terminal Card (monochrome dark) -->
-<img src="./assets/neofetch-dark.svg" alt="toilanguyen2910 neofetch card" width="100%" />
+<!-- Neofetch Terminal Card (monochrome dark, full height, no clipping) -->
+<img src="./assets/neofetch-mono.svg" alt="toilanguyen2910 neofetch card" width="100%" />
 
 </div>
 
@@ -24,7 +24,7 @@
 <div align="center">
 
 <a href="https://github.com/toilanguyen2910/GVAKey">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=toilanguyen2910&repo=GVAKey&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&icon_color=8b949e&text_color=c9d1d9&border_radius=10" alt="GVAKey Pinned Repo" />
+  <img src="./assets/gvakey-card.svg" alt="GVAKey Pinned Repo" width="680" />
 </a>
 
 <br /><br />
@@ -38,10 +38,6 @@
 <a href="https://github.com/toilanguyen2910/GVAKey/blob/main/LICENSE">
   <img src="https://img.shields.io/badge/License-MIT-30363d?style=flat-square&labelColor=161b22" alt="MIT License" />
 </a>
-
-<br />
-
-<sub>Native Windows 3-in-1 keyboard (German <code>ä/ö/ü/ß</code>, Vietnamese Telex/VNI, English) on US QWERTY — no QWERTZ swap, offline <code>der/die/das</code> lookup, TTS &amp; SHA-256 self-updater.</sub>
 
 </div>
 
