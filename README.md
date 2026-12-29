@@ -47,11 +47,7 @@
 
 <br />
 
-### Activity (3D)
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-monochrome-3d.svg" alt="3D Contribution Graph" width="100%" />
-</p>
 
 <br />
 
