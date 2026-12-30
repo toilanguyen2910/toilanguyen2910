@@ -83,7 +83,7 @@
     <!-- Core Info -->
     <text x="0" y="46"><tspan class="key">Name:</tspan><tspan class="dots"> ................ </tspan><tspan class="val">Vũ Hoàng Khôi Nguyên</tspan></text>
     <text x="0" y="72"><tspan class="key">OS:</tspan><tspan class="dots"> .................. </tspan><tspan class="sub">Windows 11</tspan></text>
-    <text x="0" y="98"><tspan class="key">Uptime:</tspan><tspan class="dots"> .............. </tspan><tspan class="sub" id="uptime">1 year, 6 months, 14 days</tspan></text>
+    <text x="0" y="98"><tspan class="key">Uptime:</tspan><tspan class="dots"> .............. </tspan><tspan class="sub" id="uptime">1 year, 6 months, 15 days</tspan></text>
     <text x="0" y="124"><tspan class="key">Location:</tspan><tspan class="dots"> ............ </tspan><tspan class="sub">Ho Chi Minh City, VN</tspan></text>
     <text x="0" y="150"><tspan class="key">Kernel:</tspan><tspan class="dots"> .............. </tspan><tspan class="val">KING OF AI · Toolmaker</tspan></text>
     <text x="0" y="176"><tspan class="key">Flagship:</tspan><tspan class="dots"> ............ </tspan><tspan class="val">GVAKey v1.3.2 (C# · MIT)</tspan></text>
@@ -102,7 +102,7 @@
     <!-- GitHub Stats -->
     <text class="section" x="0" y="388">— GitHub Stats</text>
     <line x1="130" y1="383" x2="548" y2="383" stroke="#21262d" stroke-width="1"/>
-    <text x="0" y="416"><tspan class="key">Repos:</tspan><tspan class="dots"> ... </tspan><tspan class="val" id="repos">38</tspan><tspan class="muted"> (</tspan><tspan class="sub" id="own_repos">31</tspan><tspan class="muted"> own)</tspan><tspan class="dots">  |  </tspan><tspan class="key">Stars:</tspan><tspan class="dots"> ..... </tspan><tspan class="val" id="stars">8</tspan></text>
+    <text x="0" y="416"><tspan class="key">Repos:</tspan><tspan class="dots"> ... </tspan><tspan class="val" id="repos">39</tspan><tspan class="muted"> (</tspan><tspan class="sub" id="own_repos">32</tspan><tspan class="muted"> own)</tspan><tspan class="dots">  |  </tspan><tspan class="key">Stars:</tspan><tspan class="dots"> ..... </tspan><tspan class="val" id="stars">8</tspan></text>
     <text x="0" y="442"><tspan class="key">Followers:</tspan><tspan class="dots"> </tspan><tspan class="val" id="followers">61</tspan><tspan class="dots">         |  </tspan><tspan class="key">Contribs:</tspan><tspan class="dots"> .. </tspan><tspan class="val" id="contribs">702</tspan></text>
   </g>
 </svg>
