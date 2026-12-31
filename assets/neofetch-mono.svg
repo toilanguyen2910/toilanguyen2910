@@ -83,10 +83,10 @@
     <!-- Core Info -->
     <text x="0" y="46"><tspan class="key">Name:</tspan><tspan class="dots"> ................ </tspan><tspan class="val">Vũ Hoàng Khôi Nguyên</tspan></text>
     <text x="0" y="72"><tspan class="key">OS:</tspan><tspan class="dots"> .................. </tspan><tspan class="sub">Windows 11</tspan></text>
-    <text x="0" y="98"><tspan class="key">Uptime:</tspan><tspan class="dots"> .............. </tspan><tspan class="sub" id="uptime">1 year, 6 months, 15 days</tspan></text>
+    <text x="0" y="98"><tspan class="key">Uptime:</tspan><tspan class="dots"> .............. </tspan><tspan class="sub" id="uptime">1 year, 6 months, 16 days</tspan></text>
     <text x="0" y="124"><tspan class="key">Location:</tspan><tspan class="dots"> ............ </tspan><tspan class="sub">Ho Chi Minh City, VN</tspan></text>
     <text x="0" y="150"><tspan class="key">Kernel:</tspan><tspan class="dots"> .............. </tspan><tspan class="val">KING OF AI · Toolmaker</tspan></text>
-    <text x="0" y="176"><tspan class="key">Flagship:</tspan><tspan class="dots"> ............ </tspan><tspan class="val">GVAKey v1.3.2 (C# · MIT)</tspan></text>
+    <text x="0" y="176"><tspan class="key">Flagship:</tspan><tspan class="dots"> ............ </tspan><tspan class="val">GVAKey v1.3.3 (C# · MIT)</tspan></text>
 
     <!-- Languages -->
     <text x="0" y="212"><tspan class="key">Languages.Code:</tspan><tspan class="dots"> ...... </tspan><tspan class="sub">Python, TS, C#, JS, Shell</tspan></text>
